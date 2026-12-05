@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+
+<title>VIPRE Knowledge Center</title>
+<link>https://vipreconsolebooks.my.canva.site/internet-shield</link>
+<description>VIPRE knowledge and article resources</description>
+
+<item>
+<title>VIPRE Internet Shield</title>
+<link>https://vipreconsolebooks.my.canva.site/internet-shield</link>
+<guid isPermaLink="true">https://vipreconsolebooks.my.canva.site/internet-shield</guid>
+</item>
+
+<item>
+<title>VIPRE Reading Resource</title>
+<link>https://vipreknowledgebooks.my.canva.site/reading-resource</link>
+<guid isPermaLink="true">https://vipreknowledgebooks.my.canva.site/reading-resource</guid>
+</item>
+
+<item>
+<title>VIPRE Knowledge Base</title>
+<link>https://vipreknowledebase.my.canva.site/welcome</link>
+<guid isPermaLink="true">https://vipreknowledebase.my.canva.site/welcome</guid>
+</item>
+
+<item>
+<title>VIPRE Blog Article</title>
+<link>https://vipreknowledgewise.my.canva.site/blog-article</link>
+<guid isPermaLink="true">https://vipreknowledgewise.my.canva.site/blog-article</guid>
+</item>
+
+<item>
+<title>VIPRE Personalized</title>
+<link>https://globalknowledgevipre.my.canva.site/personalized</link>
+<guid isPermaLink="true">https://globalknowledgevipre.my.canva.site/personalized</guid>
+</item>
+
+</channel>
+</rss>

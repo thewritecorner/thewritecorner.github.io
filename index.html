@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="msvalidate.01" content="488D0201C485C2168BB94C851D61CE61" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Article Directory</title>
+
+<meta name="description" content="Explore VIPRE Internet Shield information, reading resources, knowledge base articles, blog articles and personalized guidance.">
+
+<meta name="robots" content="index, follow">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <a href="#" class="logo">
+            <span class="logo-icon">V</span>
+            <span>VIPRE <small>KNOWLEDGE CENTER</small></span>
+        </a>
+        <span class="header-label">ARTICLE DIRECTORY</span>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <p class="eyebrow">INFORMATION • RESOURCES • ARTICLES</p>
+
+        <h1>Explore the <span>VIPRE</span><br>Knowledge Center</h1>
+
+        <p class="hero-description">
+            Find helpful reading resources, product information and articles
+            in one convenient directory.
+        </p>
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input type="search" id="articleSearch"
+            placeholder="Search articles and resources..."
+            aria-label="Search articles">
+        </div>
+
+        <p class="resource-count">
+            <strong id="resultCount">5</strong> resources listed
+        </p>
+    </div>
+</section>
+
+<main class="container">
+
+    <section class="directory">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">BROWSE THE COLLECTION</p>
+                <h2>Featured Resources</h2>
+            </div>
+            <p>Explore our collection of VIPRE articles</p>
+        </div>
+
+        <div class="article-grid" id="articleGrid">
+
+            <article class="article-card">
+                <span class="number">01</span>
+                <div class="card-content">
+                    <span class="category">VIPRE RESOURCE</span>
+                    <h3>VIPRE Internet Shield</h3>
+                    <p>
+                        Explore information and resources about
+                        VIPRE Internet Shield.
+                    </p>
+                    <a href="https://vipreconsolebooks.my.canva.site/internet-shield"
+                       target="_blank" rel="noopener noreferrer">
+                       Read Article →
+                    </a>
+                    <p class="url">vipreconsolebooks.my.canva.site/internet-shield</p>
+                </div>
+            </article>
+
+            <article class="article-card">
+                <span class="number">02</span>
+                <div class="card-content">
+                    <span class="category">VIPRE RESOURCE</span>
+                    <h3>VIPRE Reading Resource</h3>
+                    <p>
+                        Browse a reading resource containing
+                        VIPRE-related information.
+                    </p>
+                    <a href="https://vipreknowledgebooks.my.canva.site/reading-resource"
+                       target="_blank" rel="noopener noreferrer">
+                       Read Article →
+                    </a>
+                    <p class="url">vipreknowledgebooks.my.canva.site/reading-resource</p>
+                </div>
+            </article>
+
+            <article class="article-card">
+                <span class="number">03</span>
+                <div class="card-content">
+                    <span class="category">VIPRE RESOURCE</span>
+                    <h3>VIPRE Knowledge Base</h3>
+                    <p>
+                        Visit the welcome page for VIPRE knowledge
+                        and informational resources.
+                    </p>
+                    <a href="https://vipreknowledebase.my.canva.site/welcome"
+                       target="_blank" rel="noopener noreferrer">
+                       Read Article →
+                    </a>
+                    <p class="url">vipreknowledebase.my.canva.site/welcome</p>
+                </div>
+            </article>
+
+            <article class="article-card">
+                <span class="number">04</span>
+                <div class="card-content">
+                    <span class="category">VIPRE RESOURCE</span>
+                    <h3>VIPRE Blog Article</h3>
+                    <p>
+                        Read an article from the VIPRE knowledge
+                        and information collection.
+                    </p>
+                    <a href="https://vipreknowledgewise.my.canva.site/blog-article"
+                       target="_blank" rel="noopener noreferrer">
+                       Read Article →
+                    </a>
+                    <p class="url">vipreknowledgewise.my.canva.site/blog-article</p>
+                </div>
+            </article>
+
+            <article class="article-card">
+                <span class="number">05</span>
+                <div class="card-content">
+                    <span class="category">VIPRE RESOURCE</span>
+                    <h3>VIPRE Personalized</h3>
+                    <p>
+                        Explore personalized VIPRE information
+                        and guidance.
+                    </p>
+                    <a href="https://globalknowledgevipre.my.canva.site/personalized"
+                       target="_blank" rel="noopener noreferrer">
+                       Read Article →
+                    </a>
+                    <p class="url">globalknowledgevipre.my.canva.site/personalized</p>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="noResults" class="no-results" hidden>
+            No matching articles found. Try another search.
+        </p>
+    </section>
+
+    <section class="information">
+        <div class="info-icon">i</div>
+        <div>
+            <h3>About This Directory</h3>
+            <p>
+                This page is an independent directory of links to the
+                resources listed above. Each article is hosted on its own
+                Canva website. For product support, account questions or
+                security concerns, consult the official VIPRE website
+                and support channels.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container footer-content">
+        <span>VIPRE Knowledge Center</span>
+        <span>Article Directory</span>
+    </div>
+</footer>
+
+<script>
+const searchInput = document.getElementById("articleSearch");
+const cards = document.querySelectorAll(".article-card");
+const resultCount = document.getElementById("resultCount");
+const noResults = document.getElementById("noResults");
+
+searchInput.addEventListener("input", function () {
+    const searchValue = this.value.toLowerCase().trim();
+    let visibleCount = 0;
+
+    cards.forEach(function (card) {
+        const content = card.textContent.toLowerCase();
+        const matched = content.includes(searchValue);
+
+        card.hidden = !matched;
+
+        if (matched) {
+            visibleCount++;
+        }
+    });
+
+    resultCount.textContent = visibleCount;
+    noResults.hidden = visibleCount !== 0;
+});
+</script>
+
+</body>
+</html>
